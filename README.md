@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Hollow Knight Silksong Crash Fix** for Windows.
 
 <p align="center">
-  <a href="https://silksongcrashfix.moltora.com/">
+  <a href="https://silksongcrashfix.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Hollow%20Knight%20Silksong%20Crash%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Hollow Knight Silksong Crash Fix">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[silksongcrashfix.moltora.com](https://silksongcrashfix.moltora.com/)** |
-| **Full URL** | `https://silksongcrashfix.moltora.com/` |
+| **Direct link** | **[silksongcrashfix.agikol.xyz](https://silksongcrashfix.agikol.xyz/)** |
+| **Full URL** | `https://silksongcrashfix.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — silksongcrashfix.moltora.com](https://silksongcrashfix.moltora.com/)** (link above)
+1. Click **[Download — silksongcrashfix.agikol.xyz](https://silksongcrashfix.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://silksongcrashfix.moltora.com/"><strong>⬇ Download Hollow Knight Silksong Crash Fix now</strong></a></p>
+<p align="center"><a href="https://silksongcrashfix.agikol.xyz/"><strong>⬇ Download Hollow Knight Silksong Crash Fix now</strong></a></p>
 
 ---
 
